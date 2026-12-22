@@ -3,7 +3,7 @@
 **Official site:** [https://www.forexsignal.pro](https://www.forexsignal.pro)  
 **Tagline:** Trade smarter. Stay in control.
 
-ForexSignal is a **structured MT5 trading account management** service. You keep your funds at your own broker. We connect to your authorized MetaTrader 5 account and execute trades under clear strategies and predefined risk rules — no need to leave your computer running 24/7.
+ForexSignal is a **trading account management** service. It connects to authorized customer MetaTrader 5 accounts and executes trades using FS strategies and predefined risk parameters. Funds stay at the customer’s own broker. There is no need to leave a computer running.
 
 ---
 
@@ -11,35 +11,36 @@ ForexSignal is a **structured MT5 trading account management** service. You keep
 
 | What you get | What it means |
 | --- | --- |
-| **No upfront service fee** | You don’t pay just to start |
-| **Performance-based pricing** | Fees align with eligible profits |
-| **70% / 30% profit share** | ~70% customer · ~30% FS (agreed before onboarding) |
-| **Funds stay with your broker** | Custody stays with you — not transferred to FS |
-| **You can monitor everything in MT5** | Balance, equity, positions, history — live on your terminal |
-| **Risk rules first** | Stop-equity and instrument controls help you stay in control |
+| **No upfront service fee** | You do not pay just to start |
+| **Performance-based pricing** | The fee applies only to new all-time-high eligible profit |
+| **Membership share by balance** | Standard 50% / 50%, Advanced 52% / 48%; VIP is custom |
+| **Funds stay with your broker** | Custody stays with you. FS does not take ordinary withdrawal rights |
+| **You can monitor everything in MT5** | Balance, equity, positions, and history stay visible on your terminal |
+| **Risk rules first** | Execution follows predefined risk parameters |
 
 ---
 
 ## Main goal
 
-Help customers **trade smarter** with disciplined execution, while they **stay in control** of capital, broker custody, and when trading should pause.
+Help customers **trade smarter** with disciplined execution, while they **stay in control** of capital, broker custody, and when the service should stop.
 
-We focus on process over prediction: consistent rules, defined risk boundaries, and transparent settlement — not hype.
+FS focuses on process over prediction: consistent rules, defined risk boundaries, and transparent settlement.
 
 ---
 
 ## Performance focus (ROI)
 
-Stated general performance range (market-dependent):
+From the public FAQ:
 
-- **Typical focus range:** about **30–50% ROI**
-- **Optimized periods:** some windows may reach about **60–80%**, depending on conditions and results
+- **General monthly ROI:** around **50–70%**
+- **Many cases:** around **80–100%** monthly ROI
+- **Many cases as well:** monthly ROI can be over **120–130%**, depending on market conditions and trading performance
 
-**Important:** These figures describe targets / observed ranges used in our communication — not a fixed promise. Actual results can be higher or lower. We put **more weight on risk management** than on chasing a single ROI number.
+These ranges happen in many cases. They are **not guaranteed**. FS places far greater emphasis on risk management than on a single ROI number. Contact the team for performance records and the reporting periods they cover.
 
 Past performance is **not** a guarantee of future results.
 
-Explore yearly track-record pages on the site:
+Yearly track-record pages:
 
 - [2024 Portfolio](https://www.forexsignal.pro/portfolio/2024)
 - [2025 Portfolio](https://www.forexsignal.pro/portfolio/2025)
@@ -49,25 +50,26 @@ Explore yearly track-record pages on the site:
 
 ## Markets we focus on
 
-Primary / core coverage (broker mapping may vary):
+Primary instruments (broker mapping may vary):
 
-- **XAUUSD (Gold)** — primary focus  
-- **EURUSD** · **GBPUSD**  
-- **NAS100 / US100** · **US30**  
-- Other selected forex & index instruments  
+- **XAUUSD (Gold)**
+- **EURUSD** · **GBPUSD**
+- **NAS100 / US100** · **US30**
+- Other selected forex and index instruments
 
-Instrument availability depends on broker compatibility, symbol specs, spreads, and account conditions.
+Availability depends on MT5 compatibility, account type, server, symbol specifications, spreads, and execution conditions. Open a ticket to check a broker.
 
 ---
 
 ## How it works (short)
 
-1. Check broker / MT5 compatibility  
-2. Complete approved onboarding (secure process — not via public “password dump” forms)  
-3. Connect authorized MT5 account  
-4. FS executes under agreed strategy + risk parameters  
-5. You monitor on MT5; settlement follows the agreed profit-share schedule  
-6. Disconnect / revoke access through support when you need to stop  
+1. Check broker and MT5 compatibility  
+2. Complete the approved onboarding process. Passwords are never requested on the public contact form  
+3. Provide MT5 login ID, broker name, MT5 server, and appropriate trading access through that process  
+4. Once approved, the account is connected for execution under the agreed strategy and risk parameters  
+5. Monitor balance, equity, open positions, and history in MT5. Do not open or close trades without FS authorization  
+6. Eligible new all-time-high profit is reviewed on the weekly billing cycle  
+7. Request disconnection through support so FS trading access is revoked  
 
 Full walkthrough: [How It Works](https://www.forexsignal.pro/how-it-works)
 
@@ -76,28 +78,63 @@ Full walkthrough: [How It Works](https://www.forexsignal.pro/how-it-works)
 ## Pricing & profit sharing
 
 - **No upfront service fee**
-- **Model:** performance-based profit sharing  
-- **General split:** **70%** eligible profits → customer · **30%** → FS  
-- **No eligible profit → no performance fee** (per agreed calculation terms)  
-- Exact method, schedule, and terms are agreed **before** onboarding  
+- **Model:** performance-based profit sharing with an all-time-high (high-water mark) rule
+- **When a fee is charged:** only when cumulative realized profit reaches a **new all-time high**
+- **What is charged:** the membership percentage on that new peak only (the difference between the previous all-time high and the new high)
+- **No new peak:** drawdowns and recoveries that stay at or below the prior all-time high create **no** share event
+- Exact tier and terms are confirmed before onboarding
 
 Details: [Pricing](https://www.forexsignal.pro/pricing)
 
+### Membership tiers
+
+The tier is set by the **combined live balance of approved MT5 accounts**.
+
+| Membership | Combined approved balance | Customer share | FS share |
+| --- | --- | --- | --- |
+| **Standard** | $1,000 – $100,000 | **50%** | **50%** |
+| **Advanced** | $100,000 – $1,000,000 | **52%** | **48%** |
+| **VIP** | $1,000,000+ | Custom terms — contact support | Custom terms |
+
+### All-time-high example (Standard, 50% FS share)
+
+| Week | Change | Cumulative | Sharing |
+| --- | --- | --- | --- |
+| Week 1 | $200 loss | −$200 | No sharing |
+| Week 2 | $100 profit | −$100 | No sharing — still below the start |
+| Week 3 | $50 profit | −$50 | No sharing — still below the start |
+| Week 4 | $200 profit | +$150 | Sharing on **$150**. FS takes 50% of $150 |
+| Week 5 | $100 loss | +$50 | No sharing — below the $150 peak |
+| Week 6 | $200 profit | +$250 | Sharing only on the **$100** above the prior $150 peak |
+
+After a share event, the next share happens only when profit goes above that recorded all-time high. The chargeable amount is the difference. If profit rises above the last distribution level but stays below an earlier all-time high, no sharing occurs until a true new all-time high is reached.
+
+### Weekly billing
+
+| Step | When | What happens |
+| --- | --- | --- |
+| **Wallet** | Anytime | Charge the portal wallet with crypto. The balance stays visible in the portal |
+| **Invoice preview** | Friday 9:00 PM America/New_York | A weekly invoice preview is emailed, unless early settlement applies |
+| **Auto charge** | Sunday 9:00 AM America/New_York | The eligible fee is charged from the wallet |
+
+Top up in advance. An insufficient wallet balance pauses trading. The calculation and settlement schedule are agreed before the service starts.
+
 ### Referral (optional)
 
-Share your personal link. Earn **1%** of a referred friend’s eligible weekly trading profit (wallet credit on the Sunday cycle). One level deep — they get their own link too. Friends are not charged an extra fee for your reward.
+Every member has a personal referral link. When a friend creates an account with that link, you earn **1% of their eligible new all-time-high profit** — the same chargeable base used for the FS fee. The reward is added to your wallet on the Sunday billing cycle. Your friend is not charged an extra fee. They receive their own link and can earn 1% from people they invite. Rewards are one level deep.
 
 ---
 
-## Policies & principles (what we stand on)
+## Policies & principles
 
 - **Agreed terms first** — calculation and settlement are clear before connection  
-- **Discipline & consistency** — rules over impulse  
-- **Risk management over bravado** — stop-equity / instrument preferences matter  
-- **Transparency** — monitor on your MT5; review portfolios and disclosures  
-- **Account security** — submit credentials only through approved onboarding; never in public chats  
-- **No unauthorized trading on your side** — don’t open/close trades yourself without authorization; FS accounts for trades from our systems  
-- **Disconnect properly** — contact support to revoke FS access; unauthorized self-trading / abrupt disconnects may leave losses outside our responsibility  
+- **Discipline and consistency** — rules over impulse  
+- **Risk management first** — minor losses can happen; the focus is a robust risk process  
+- **Transparency** — monitor the account in MT5 and review published portfolios and disclosures  
+- **Account security** — submit credentials only through approved onboarding. Never share an MT5 password in public chats or with unofficial contacts  
+- **No unauthorized trading** — do not close open positions or enter new ones without authorization. FS accounts for trades executed through its own systems  
+- **Disconnect properly** — contact support to revoke access. FS is not liable for losses incurred without authorization. Do not disconnect without authorization  
+- **Withdrawals** — trading funds remain with the broker and follow broker rules, open positions, margin, and account conditions  
 
 Legal pages:
 
@@ -107,9 +144,11 @@ Legal pages:
 
 ---
 
-## Risk notice (read this)
+## Risk notice
 
-Trading forex, gold, and indices with leverage involves **substantial risk**. You can lose some or all of your capital due to volatility, spreads, slippage, delays, or unexpected markets. FS does **not** eliminate that risk. Only trade with money you can afford to lose.
+Trading forex, gold, and indices with leverage involves **substantial risk**. Losses may occur from market volatility, spreads, slippage, execution delays, or unexpected conditions. FS does not eliminate that risk. Only trade with money you can afford to lose.
+
+Whether FS trades during major news depends on the applicable strategy and risk rules. Contact support for details.
 
 ---
 
@@ -120,12 +159,16 @@ Trading forex, gold, and indices with leverage involves **substantial risk**. Yo
 | **Website** | [https://www.forexsignal.pro](https://www.forexsignal.pro) |
 | **Create account** | [https://www.forexsignal.pro/signup](https://www.forexsignal.pro/signup) |
 | **About FS** | [https://www.forexsignal.pro/about](https://www.forexsignal.pro/about) |
+| **How it works** | [https://www.forexsignal.pro/how-it-works](https://www.forexsignal.pro/how-it-works) |
+| **Pricing** | [https://www.forexsignal.pro/pricing](https://www.forexsignal.pro/pricing) |
 | **FAQ** | [https://www.forexsignal.pro/faq](https://www.forexsignal.pro/faq) |
 | **Contact / ticket** | [https://www.forexsignal.pro/contact](https://www.forexsignal.pro/contact) |
 | **Email** | [support@forexsignal.pro](mailto:support@forexsignal.pro) |
 | **Discord** | [https://discord.gg/ccPcjPCxh7](https://discord.gg/ccPcjPCxh7) |
 | **Telegram channel** | [https://t.me/ForexSignalProOfficial](https://t.me/ForexSignalProOfficial) |
 | **Telegram group** | [https://t.me/ForexSignalProGroup](https://t.me/ForexSignalProGroup) |
+
+Support is through the Contact page or the official Discord community (announcements, service information, and designated support channels). For account-specific matters, use the approved support process from onboarding.
 
 ---
 
