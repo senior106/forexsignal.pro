@@ -165,8 +165,10 @@ Whether FS trades during major news depends on the applicable strategy and risk 
 | **Contact / ticket** | [https://www.forexsignal.pro/contact](https://www.forexsignal.pro/contact) |
 | **Email** | [support@forexsignal.pro](mailto:support@forexsignal.pro) |
 | **Discord** | [https://discord.gg/ccPcjPCxh7](https://discord.gg/ccPcjPCxh7) |
-| **Telegram channel** | [https://t.me/ForexSignalProOfficial](https://t.me/ForexSignalProOfficial) |
-| **Telegram group** | [https://t.me/ForexSignalProGroup](https://t.me/ForexSignalProGroup) |
+| **LinkedIn** | [https://www.linkedin.com/company/forexsignalpro](https://www.linkedin.com/company/forexsignalpro) |
+| **X** | [https://x.com/fxsignalpro_](https://x.com/fxsignalpro_) |
+| **Instagram** | [https://www.instagram.com/forexsignalproofficial](https://www.instagram.com/forexsignalproofficial) |
+| **Facebook** | [https://www.facebook.com/profile.php?id=61597335733918](https://www.facebook.com/profile.php?id=61597335733918) |
 
 Support is through the Contact page or the official Discord community (announcements, service information, and designated support channels). For account-specific matters, use the approved support process from onboarding.
 
